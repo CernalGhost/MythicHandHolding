@@ -3,7 +3,7 @@
 A World of Warcraft addon for **Midnight Season 2 Mythic+** and **Midnight raids** on retail, plus **raid tips for every Classic client** (Classic Era, TBC Anniversary, MoP Classic). One compact window, one click per party/raid chat callout — interrupts, boss mechanics, and tips.
 
 **Author:** CernalGhost  
-**Version:** 1.7.0  
+**Version:** 1.7.1  
 **Slash command:** `/mhh` or `/mythichandholding`  
 **Download:** [CurseForge](https://www.curseforge.com/wow/addons/mythic-hand-holding/preview) · [GitHub](https://github.com/CernalGhost/MythicHandHolding)
 
@@ -71,7 +71,7 @@ Enable **Load out of date AddOns** if the Interface number lags a patch.
 
 ## Requirements and client limits
 
-One `.toc` loads on every client (`## Interface: 120105, …, 50504, 20506, 16001, 11509`).
+One `.toc` loads on every client (`## Interface: 120107, …, 50504, 20506, 16001, 11509`).
 
 | Client | Content | Links | Chat limits |
 |---|---|---|---|

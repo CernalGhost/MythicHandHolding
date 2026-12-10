@@ -1,5 +1,9 @@
 # Mythic Hand Holding - Changelog
 
+## 1.7.1
+
+- Add Interface 120107 (Patch 12.1.7).
+
 ## 1.7.0
 
 - Patch 12.1.5 raid: The Unbinding of Kith'ix (Kith'ix lair) as the first raid tab, with encounter/instance IDs, 37 ability spell IDs, Heroic and Mythic callouts, entrance and loot tips. Auto-opens on zone-in by map ID.
